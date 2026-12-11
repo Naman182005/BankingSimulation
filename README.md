@@ -69,3 +69,10 @@ To start fresh, delete the contents of both files (or the whole `data` folder). 
 
 - PIN entry is visible on screen. This is a simplification for the console.
 - The "Apply Monthly Interest" admin option credits interest every time it is chosen, so use it once per simulated month.
+
+## System Architecture & Workflow
+
+![BankingSimulation Architecture](image/e9a639d4-4d50-43e0-98ac-c3866e4d1f75.webp)
+
+### Execution Flow Animation
+![BankingSimulation Workflow GIF](image/af3e7094-0656-4541-af41-be11325c3abf.gif)
